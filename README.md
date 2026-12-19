@@ -4,7 +4,7 @@
 
 Instant snips, GIFs and screen recordings for Windows, with a mini editor. Made for pasting into Discord. Follows your Windows light/dark mode and accent colour.
 
-**[Download](https://github.com/KashTheKing/better-screenshot/releases/latest/download/BetterScreenshot-Setup.exe)** (1.5 MB) · **[Docs](https://kashtheking.github.io/better-screenshot/)**
+**[Download](https://github.com/KashTheKing/better-screenshot/releases/latest/download/BetterScreenshot-Setup.exe)** (1.5 MB) · **[Docs](https://kashtheking.com/better-screenshot/)**
 
 | Keys | What it does |
 |------|--------------|
